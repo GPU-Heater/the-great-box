@@ -179,3 +179,12 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+
+data/ollama_settings.json
+translate/*
+!translate/download.json
+!translate/index.json
+zim_files/*
+!zim_files/download.json
+!zim_files/stack-exchange.json

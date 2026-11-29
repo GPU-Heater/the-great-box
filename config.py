@@ -29,7 +29,7 @@ OLLAMA_NUM_CTX = int(os.environ.get("OLLAMA_NUM_CTX", "8192"))
 AGENT_MAX_STEPS = int(os.environ.get("AGENT_MAX_STEPS", "6"))
 
 HOST = os.environ.get("HOST", "0.0.0.0")
-PORT = int(os.environ.get("PORT", "5000"))
+PORT = int(os.environ.get("PORT", "2015"))
 DEBUG = os.environ.get("FLASK_DEBUG", "0").lower() in {"1", "true", "yes"}
 
 ZIM_DIR.mkdir(parents=True, exist_ok=True)

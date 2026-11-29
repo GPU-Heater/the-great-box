@@ -42,9 +42,14 @@ the-great-box/
 │   ├── script.js
 │   └── style.css
 ├── translate/
+│   ├── download.json
 │   └── index.json
 ├── zim_files/
+│   ├── download.json
+│   └── stack-exchange.json
 ├── data/
+├── download.sh
+├── download.bat
 ├── requirements.txt
 ├── start.sh
 └── start.bat
@@ -58,20 +63,50 @@ the-great-box/
 - Optional: [Ollama](https://ollama.com/) with at least one model downloaded.
 - Optional: Argos Translate model package files for the language pairs you intend to use.
 
-The application does not download ZIM archives or Argos model packages automatically.
+The application does not download ZIM archives or Argos model packages automatically on startup, though helper scripts (`download.sh` and `download.bat`) are provided for selective downloading.
 
 ## Quick start
 
-### Windows
+### 1. Download data (ZIM archives & translation models)
 
-1. Copy one or more `.zim` files into `zim_files`.
-2. Copy any Argos model packages (`*.argosmodel`) you use into `translate`.
+Use the provided selective downloader scripts to fetch ZIM archives and Argos Translate language models into their respective directories (`zim_files/` and `translate/`).
+
+#### Linux and macOS
+
+Make the downloader script executable once and run it:
+
+```bash
+chmod +x download.sh
+./download.sh
+```
+
+#### Windows
+
+Double-click `download.bat` or run it from Command Prompt / PowerShell:
+
+```bat
+download.bat
+```
+
+Both scripts allow you to:
+- Select specific language pairs from `translate/download.json` (saved directly into `translate/` without renaming).
+- Select specific ZIM archives from `zim_files/download.json` (downloaded sequentially and renamed automatically upon completion into `zim_files/`).
+- Download all or individual Stack Exchange archives via the single `stack-exchange` option (backed by `zim_files/stack-exchange.json`).
+
+*(Note: Update `TRANSLATE_JSON_DIR`, `ZIM_JSON_DIR`, and `STACK_JSON_DIR` at the top of `download.sh` or `download.bat` to match the directories where your JSON manifest files reside.)*
+
+### 2. Start the application
+
+#### Windows
+
+1. Ensure one or more `.zim` files are in `zim_files`.
+2. Ensure any Argos model packages (`*.argosmodel`) you use are in `translate`.
 3. Double-click `start.bat`.
 
-### Linux and macOS
+#### Linux and macOS
 
-1. Copy one or more `.zim` files into `zim_files`.
-2. Copy any Argos model packages (`*.argosmodel`) you use into `translate`.
+1. Ensure one or more `.zim` files are in `zim_files`.
+2. Ensure any Argos model packages (`*.argosmodel`) you use are in `translate`.
 3. Make the startup script executable once:
 
    ```bash
@@ -98,10 +133,10 @@ On Windows, use `.venv\Scripts\python.exe` in place of `.venv/bin/python`.
 
 ## Network access
 
-By default, the application listens on `0.0.0.0:5000`, so it is not restricted to `127.0.0.1`.
+By default, the application listens on `0.0.0.0:2015`, so it is not restricted to `127.0.0.1`.
 
-- On the computer running the application, open `http://127.0.0.1:5000`.
-- From another device on the same network, open `http://<server-ip>:5000`, replacing `<server-ip>` with the host computer's LAN IP address.
+- On the computer running the application, open `http://127.0.0.1:2015`.
+- From another device on the same network, open `http://<server-ip>:2015`, replacing `<server-ip>` with the host computer's LAN IP address.
 - Allow inbound TCP traffic on the selected port in the host firewall if other devices cannot connect.
 - Set `PORT` to use a different port and `HOST` to override the bind address.
 
@@ -109,7 +144,7 @@ Binding to `0.0.0.0` makes the app reachable on available network interfaces; it
 
 ## Adding ZIM archives
 
-Place `.zim` files into `zim_files`:
+You can download archives using `download.sh` / `download.bat` or manually place `.zim` files into `zim_files`:
 
 ```text
 the-great-box/
@@ -130,7 +165,7 @@ Select an archive from the sidebar to open its main page. To open other articles
 
 The `translate/index.json` file is included. It maps language codes to the expected Argos model package filenames.
 
-Copy the model package files you already have into `translate`. For example:
+Download model packages using `download.sh` / `download.bat` or copy existing `.argosmodel` files into `translate`. For example:
 
 ```text
 translate/
@@ -151,7 +186,7 @@ Set `ARGOS_PACKAGES_DIR` to use a different package directory.
 2. Download at least one model, for example:
 
    ```bash
-   ollama pull qwen2.5:7b
+   ollama pull qwen3.8:27b
    ```
 
 3. Start The Great Box.
@@ -222,7 +257,7 @@ Content-Type: application/json
 Example using `curl`:
 
 ```bash
-curl -X POST http://127.0.0.1:5000/api/agent-search \
+curl -X POST http://127.0.0.1:2015/api/agent-search \
   -H "Content-Type: application/json" \
   -d '{"prompt":"What do the archives say about the history of printing?","target_lang":"en"}'
 ```
@@ -236,7 +271,7 @@ The response contains the submitted prompt, target language, generated answer, a
 | `ZIM_DIR` | `./zim_files` | Directory containing ZIM files |
 | `ARGOS_PACKAGES_DIR` | `./translate` | Directory containing the Argos language index and model packages |
 | `HOST` | `0.0.0.0` | Flask bind address |
-| `PORT` | `5000` | Flask port |
+| `PORT` | `2015` | Flask port |
 | `FLASK_DEBUG` | `0` | Enable Flask debug mode when set to `1`, `true`, or `yes` |
 | `LOG_LEVEL` | `INFO` | Application logging level |
 
@@ -248,3 +283,22 @@ The response contains the submitted prompt, target language, generated answer, a
 - Article links in the viewer are disabled by design. Use archive selection and search results to access articles.
 - Translation is available only when the required Argos model packages are installed.
 - The built-in Flask server is intended for local or trusted-network use, not as a hardened public-internet deployment.
+
+## Licenses
+
+### Project License
+
+This project (**The Great Box**) is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See the `LICENSE` file or <https://www.gnu.org/licenses/agpl-3.0.html> for full terms.
+
+### Third-Party Software & Data Licenses
+
+Downloaded data archives and external translation components are governed by their own respective licenses:
+
+- **Argos Translate & Language Models:**
+  - The Argos Translate library is licensed under the **MIT License** (or **CC0 / Public Domain** for various components).
+  - Pre-trained `.argosmodel` packages (built on OpenNMT / CTranslate2) are generally distributed under **CC0 1.0 Universal (Public Domain)** or **MIT** terms depending on the underlying training corpus (such as Opus/ParaCrawl). Refer to the `metadata.json` inside each `.argosmodel` archive for exact model attribution.
+- **ZIM Archives (distributed via Kiwix):**
+  - **Wikimedia Projects** (*Wikipedia, Wikibooks, Wikisource, Wiktionary, Wikiversity, Wikivoyage*): Text content is licensed under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** (and/or **CC BY-SA 3.0**). Media files carry individual free licenses as noted on their source pages.
+  - **Stack Overflow & Stack Exchange Network:** User-contributed content is licensed under **Creative Commons Attribution-ShareAlike (CC BY-SA)** — specifically **CC BY-SA 2.5**, **CC BY-SA 3.0**, or **CC BY-SA 4.0** depending on the post creation/edit date.
+  - **iFixit:** Repair guides and community content are licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0)**.
+  - **Kiwix & `libzim`:** The ZIM format tooling and `libzim` reader library are licensed under the **GNU General Public License v2.0 or later (GPL-2.0+)** / **GPL-3.0**.

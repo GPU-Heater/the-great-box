@@ -1,0 +1,782 @@
+{
+    "3d-printing":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/3dprinting.stackexchange.com_en_all_2026-10.zim",
+        "size": "115 MB",
+        "rename": "3d-printing.zim"
+    },
+    "academia":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/academia.stackexchange.com_en_all_2026-10.zim",
+        "size": "281 MB",
+        "rename": "academia.zim"
+    },
+    "ai":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/ai.stackexchange.com_en_all_2026-10.zim",
+        "size": "100 MB",
+        "rename": "ai.zim"
+    },
+    "alcohol":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/alcohol.stackexchange.com_en_all_2026-10.zim",
+        "size": "13 MB",
+        "rename": "alcohol.zim"
+    },
+    "android":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/android.stackexchange.com_en_all_2026-10.zim",
+        "size": "393 MB",
+        "rename": "android.zim"
+    },
+    "anime":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/anime.stackexchange.com_en_all_2026-10.zim",
+        "size": "229 MB",
+        "rename": "anime.zim"
+    },
+    "apple":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/apple.stackexchange.com_en_all_2026-10.zim",
+        "size": "1.1 GB",
+        "rename": "apple.zim"
+    },
+    "arduino":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/arduino.stackexchange.com_en_all_2026-10.zim",
+        "size": "248 MB",
+        "rename": "arduino.zim"
+    },
+    "astronomy":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/astronomy.stackexchange.com_en_all_2026-10.zim",
+        "size": "188 MB",
+        "rename": "astronomy.zim"
+    },
+    "aviation":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/aviation.stackexchange.com_en_all_2026-10.zim",
+        "size": "487 MB",
+        "rename": "aviation.zim"
+    },
+    "bicycles":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/bicycles.stackexchange.com_en_all_2026-10.zim",
+        "size": "476 MB",
+        "rename": "bicycles.zim"
+    },
+    "bioacoustics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/bioacoustics.stackexchange.com_en_all_2026-10.zim",
+        "size": "9.6 MB",
+        "rename": "bioacoustics.zim"
+    },
+    "bioinformatics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/bioinformatics.stackexchange.com_en_all_2026-10.zim",
+        "size": "55 MB",
+        "rename": "bioinformatics.zim"
+    },
+    "biology":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/biology.stackexchange.com_en_all_2026-10.zim",
+        "size": "405 MB",
+        "rename": "biology.zim"
+    },
+    "bitcoin":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/bitcoin.stackexchange.com_en_all_2026-10.zim",
+        "size": "149 MB",
+        "rename": "bitcoin.zim"
+    },
+    "blender":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/blender.stackexchange.com_en_all_2026-10.zim",
+        "size": "2.7 GB",
+        "rename": "blender-software.zim"
+    },
+    "boardgames":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/boardgames.stackexchange.com_en_all_2026-10.zim",
+        "size": "103 MB",
+        "rename": "boardgames.zim"
+    },
+    "bricks":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/bricks.stackexchange.com_en_all_2026-10.zim",
+        "size": "148 MB",
+        "rename": "bricks.zim"
+    },
+    "buddhism":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/buddhism.stackexchange.com_en_all_2026-10.zim",
+        "size": "80 MB",
+        "rename": "buddhism.zim"
+    },
+    "chemistry":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/chemistry.stackexchange.com_en_all_2026-10.zim",
+        "size": "401 MB",
+        "rename": "chemistry.zim"
+    },
+    "chess":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/chess.stackexchange.com_en_all_2026-10.zim",
+        "size": "78 MB",
+        "rename": "chess.zim"
+    },
+    "christianity":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/christianity.stackexchange.com_en_all_2026-10.zim",
+        "size": "185 MB",
+        "rename": "christianity.zim"
+    },
+    "codereview":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/codereview.stackexchange.com_en_all_2026-10.zim",
+        "size": "528 MB",
+        "rename": "code-reviewing.zim"
+    },
+    "coffee":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/coffee.stackexchange.com_en_all_2026-10.zim",
+        "size": "17 MB",
+        "rename": "coffee.zim"
+    },
+    "community-building":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/communitybuilding.stackexchange.com_en_all_2026-10.zim",
+        "size": "6.0 MB",
+        "rename": "community-building.zim"
+    },
+    "computer-graphics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/computergraphics.stackexchange.com_en_all_2026-10.zim",
+        "size": "51 MB",
+        "rename": "computer-graphics.zim"
+    },
+    "constructed-languages":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/conlang.stackexchange.com_en_all_2026-10.zim",
+        "size": "7.3 MB",
+        "rename": "constructed-languages.zim"
+    },
+    "cooking":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/cooking.stackexchange.com_en_all_2026-10.zim",
+        "size": "227 MB",
+        "rename": "cooking.zim"
+    },
+    "crafts":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/crafts.stackexchange.com_en_all_2026-10.zim",
+        "size": "56 MB",
+        "rename": "crafts.zim"
+    },
+    "crypto":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/crypto.stackexchange.com_en_all_2026-10.zim",
+        "size": "177 MB",
+        "rename": "crypto.zim"
+    },
+    "computer-sciences":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/cs.stackexchange.com_en_all_2026-10.zim",
+        "size": "202 MB",
+        "rename": "computer-sciences.zim"
+    },
+    "computer-sciences-educators":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/cseducators.stackexchange.com_en_all_2026-10.zim",
+        "size": "16 MB",
+        "rename": "computer-sciences-educators.zim"
+    },
+    "theoretical-computer-sciences":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/cstheory.stackexchange.com_en_all_2026-10.zim",
+        "size": "71 MB",
+        "rename": "theoretical-computer-sciences.zim"
+    },
+    "data-sciences":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/datascience.stackexchange.com_en_all_2026-10.zim",
+        "size": "260 MB",
+        "rename": "data-sciences.zim"
+    },
+    "database-administration":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/dba.stackexchange.com_en_all_2026-10.zim",
+        "size": "670 MB",
+        "rename": "database-administration.zim"
+    },
+    "devops":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/devops.stackexchange.com_en_all_2026-10.zim",
+        "size": "32 MB",
+        "rename": "devops.zim"
+    },
+    "diy":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/diy.stackexchange.com_en_all_2026-10.zim",
+        "size": "1.9 GB",
+        "rename": "do-it-yourself.zim"
+    },
+    "drones":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/drones.stackexchange.com_en_all_2026-10.zim",
+        "size": "12 MB",
+        "rename": "drones-uav.zim"
+    },
+    "digital-signal-processing":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/dsp.stackexchange.com_en_all_2026-10.zim",
+        "size": "362 MB",
+        "rename": "digital-signal-processing.zim"
+    },
+    "earth-sciences":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/earthscience.stackexchange.com_en_all_2026-10.zim",
+        "size": "127 MB",
+        "rename": "earth-sciences.zim"
+    },
+    "ebooks":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/ebooks.stackexchange.com_en_all_2026-10.zim",
+        "size": "14 MB",
+        "rename": "ebooks.zim"
+    },
+    "economics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/economics.stackexchange.com_en_all_2026-10.zim",
+        "size": "110 MB",
+        "rename": "economics.zim"
+    },
+    "electronics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/electronics.stackexchange.com_en_all_2026-10.zim",
+        "size": "4.0 GB",
+        "rename": "electronics.zim"
+    },
+    "engineering":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/engineering.stackexchange.com_en_all_2026-10.zim",
+        "size": "247 MB",
+        "rename": "engineering.zim"
+    },
+    "expatriates-expat":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/expatriates.stackexchange.com_en_all_2026-10.zim",
+        "size": "41 MB",
+        "rename": "expatriates-expat.zim"
+    },
+    "fitness":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/fitness.stackexchange.com_en_all_2026-10.zim",
+        "size": "76 MB",
+        "rename": "fitness.zim"
+    },
+    "freelancing":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/freelancing.stackexchange.com_en_all_2026-10.zim",
+        "size": "13 MB",
+        "rename": "freelancing.zim"
+    },
+    "game-development":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/gamedev.stackexchange.com_en_all_2026-10.zim",
+        "size": "509 MB",
+        "rename": "game-development.zim"
+    },
+    "gaming":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/gaming.stackexchange.com_en_all_2026-10.zim",
+        "size": "775 MB",
+        "rename": "gaming.zim"
+    },
+    "gardening":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/gardening.stackexchange.com_en_all_2026-10.zim",
+        "size": "890 MB",
+        "rename": "gardening.zim"
+    },
+    "generative-ai":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/genai.stackexchange.com_en_all_2026-10.zim",
+        "size": "11 MB",
+        "rename": "generative-ai.zim"
+    },
+    "genetics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/genealogy.stackexchange.com_en_all_2026-10.zim",
+        "size": "61 MB",
+        "rename": "genetics.zim"
+    },
+    "geographical-information-systems-gis":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/gis.stackexchange.com_en_all_2026-10.zim",
+        "size": "2.0 GB",
+        "rename": "geographical-information-systems-gis.zim"
+    },
+    "graphic-design":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/graphicdesign.stackexchange.com_en_all_2026-10.zim",
+        "size": "887 MB",
+        "rename": "graphic-design.zim"
+    },
+    "amateur-radio":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim",
+        "size": "74 MB",
+        "rename": "amateur-radio.zim"
+    },
+    "hardware-recommendations":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/hardwarerecs.stackexchange.com_en_all_2026-10.zim",
+        "size": "40 MB",
+        "rename": "hardware-recommendations.zim"
+    },
+    "biblical-hermeneutics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/hermeneutics.stackexchange.com_en_all_2026-10.zim",
+        "size": "191 MB",
+        "rename": "biblical-hermeneutics.zim"
+    },
+    "hinduism":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/hinduism.stackexchange.com_en_all_2026-10.zim",
+        "size": "198 MB",
+        "rename": "hinduism.zim"
+    },
+    "history":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/history.stackexchange.com_en_all_2026-10.zim",
+        "size": "309 MB",
+        "rename": "history.zim"
+    },
+    "homebrew":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/homebrew.stackexchange.com_en_all_2026-10.zim",
+        "size": "36 MB",
+        "rename": "homebrew.zim"
+    },
+    "history-of-science":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/hsm.stackexchange.com_en_all_2026-10.zim",
+        "size": "48 MB",
+        "rename": "history-of-science.zim"
+    },
+    "interpersonal":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/interpersonal.stackexchange.com_en_all_2026-10.zim",
+        "size": "38 MB",
+        "rename": "interpersonal.zim"
+    },
+    "internet-of-things":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/iot.stackexchange.com_en_all_2026-10.zim",
+        "size": "20 MB",
+        "rename": "internet-of-things.zim"
+    },
+    "islam":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/islam.stackexchange.com_en_all_2026-10.zim",
+        "size": "85 MB",
+        "rename": "islam.zim"
+    },
+    "judaism":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/judaism.stackexchange.com_en_all_2026-10.zim",
+        "size": "290 MB",
+        "rename": "judaism.zim"
+    },
+    "language-development":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/langdev.stackexchange.com_en_all_2026-10.zim",
+        "size": "11 MB",
+        "rename": "language-development.zim"
+    },
+    "language-learning":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/languagelearning.stackexchange.com_en_all_2026-10.zim",
+        "size": "12 MB",
+        "rename": "language-learning.zim"
+    },
+    "law":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/law.stackexchange.com_en_all_2026-10.zim",
+        "size": "179 MB",
+        "rename": "law.zim"
+    },
+    "lifehacks":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/lifehacks.stackexchange.com_en_all_2026-10.zim",
+        "size": "47 MB",
+        "rename": "lifehacks.zim"
+    },
+    "linguistics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/linguistics.stackexchange.com_en_all_2026-10.zim",
+        "size": "83 MB",
+        "rename": "linguistics.zim"
+    },
+    "literature":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/literature.stackexchange.com_en_all_2026-10.zim",
+        "size": "71 MB",
+        "rename": "literature.zim"
+    },
+    "martial-arts":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/martialarts.stackexchange.com_en_all_2026-10.zim",
+        "size": "27 MB",
+        "rename": "martial-arts.zim"
+    },
+    "math":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/math.stackexchange.com_en_all_2026-08.zim",
+        "size": "6.9 GB",
+        "rename": "math.zim"
+    },
+    "math-educators":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/matheducators.stackexchange.com_en_all_2026-10.zim",
+        "size": "56 MB",
+        "rename": "math-educators.zim"
+    },
+    "matter-modeling":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/mattermodeling.stackexchange.com_en_all_2026-10.zim",
+        "size": "47 MB",
+        "rename": "matter-modeling.zim"
+    },
+    "mechanics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/mechanics.stackexchange.com_en_all_2026-10.zim",
+        "size": "326 MB",
+        "rename": "mechanics.zim"
+    },
+    "medical-sciences":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/medicalsciences.stackexchange.com_en_all_2026-10.zim",
+        "size": "58 MB",
+        "rename": "medical-sciences.zim"
+    },
+    "money":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/money.stackexchange.com_en_all_2026-10.zim",
+        "size": "242 MB",
+        "rename": "money.zim"
+    },
+    "movies":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/movies.stackexchange.com_en_all_2026-10.zim",
+        "size": "276 MB",
+        "rename": "movies.zim"
+    },
+    "music":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/music.stackexchange.com_en_all_2026-10.zim",
+        "size": "329 MB",
+        "rename": "music.zim"
+    },
+    "music-fans":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/musicfans.stackexchange.com_en_all_2026-10.zim",
+        "size": "18 MB",
+        "rename": "music-fans.zim"
+    },
+    "mythology":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/mythology.stackexchange.com_en_all_2026-10.zim",
+        "size": "30 MB",
+        "rename": "mythology.zim"
+    },
+    "network-engineering":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/networkengineering.stackexchange.com_en_all_2026-10.zim",
+        "size": "124 MB",
+        "rename": "network-engineering.zim"
+    },
+    "open-data":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/opendata.stackexchange.com_en_all_2026-10.zim",
+        "size": "40 MB",
+        "rename": "open-data.zim"
+    },
+    "opensource":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/opensource.stackexchange.com_en_all_2026-10.zim",
+        "size": "29 MB",
+        "rename": "opensource.zim"
+    },
+    "operations-research":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/or.stackexchange.com_en_all_2026-10.zim",
+        "size": "33 MB",
+        "rename": "operations-research.zim"
+    },
+    "outdoors":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/outdoors.stackexchange.com_en_all_2026-10.zim",
+        "size": "135 MB",
+        "rename": "outdoors.zim"
+    },
+    "parenting":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/parenting.stackexchange.com_en_all_2026-10.zim",
+        "size": "57 MB",
+        "rename": "parenting.zim"
+    },
+    "patents":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/patents.stackexchange.com_en_all_2026-10.zim",
+        "size": "34 MB",
+        "rename": "patents.zim"
+    },
+    "pets":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/pets.stackexchange.com_en_all_2026-10.zim",
+        "size": "83 MB",
+        "rename": "pets.zim"
+    },
+    "philosophy":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/philosophy.stackexchange.com_en_all_2026-10.zim",
+        "size": "209 MB",
+        "rename": "philosophy.zim"
+    },
+    "photography":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/photo.stackexchange.com_en_all_2026-10.zim",
+        "size": "430 MB",
+        "rename": "photography.zim"
+    },
+    "physics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/physics.stackexchange.com_en_all_2026-10.zim",
+        "size": "1.7 GB",
+        "rename": "physics.zim"
+    },
+    "poker":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/poker.stackexchange.com_en_all_2026-10.zim",
+        "size": "15 MB",
+        "rename": "poker.zim"
+    },
+    "politics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/politics.stackexchange.com_en_all_2026-10.zim",
+        "size": "202 MB",
+        "rename": "politics.zim"
+    },
+    "project-management":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/pm.stackexchange.com_en_all_2026-10.zim",
+        "size": "48 MB",
+        "rename": "project-management.zim"
+    },
+    "proof-assistants":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/proofassistants.stackexchange.com_en_all_2026-10.zim",
+        "size": "11 MB",
+        "rename": "proof-assistants.zim"
+    },
+    "psychology":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/psychology.stackexchange.com_en_all_2026-10.zim",
+        "size": "61 MB",
+        "rename": "psychology.zim"
+    },
+    "puzzling":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/puzzling.stackexchange.com_en_all_2026-10.zim",
+        "size": "564 MB",
+        "rename": "puzzling.zim"
+    },
+    "quantitive-finance":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/quant.stackexchange.com_en_all_2026-10.zim",
+        "size": "153 MB",
+        "rename": "quantitive-finance.zim"
+    },
+    "quantum-computing":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/quantumcomputing.stackexchange.com_en_all_2026-10.zim",
+        "size": "95 MB",
+        "rename": "quantum-computing.zim"
+    },
+    "raspberry-pi":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/raspberrypi.stackexchange.com_en_all_2026-10.zim",
+        "size": "285 MB",
+        "rename": "raspberry-pi.zim"
+    },
+    "retro-computing":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/retrocomputing.stackexchange.com_en_all_2026-10.zim",
+        "size": "120 MB",
+        "rename": "retro-computing.zim"
+    },
+    "reverse-engineering":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/reverseengineering.stackexchange.com_en_all_2026-10.zim",
+        "size": "110 MB",
+        "rename": "reverse-engineering.zim"
+    },
+    "robotics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/robotics.stackexchange.com_en_all_2026-10.zim",
+        "size": "232 MB",
+        "rename": "robotics.zim"
+    },
+    "role-playing-games":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/rpg.stackexchange.com_en_all_2026-10.zim",
+        "size": "323 MB",
+        "rename": "role-playing-games.zim"
+    },
+    "computational-sciences":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/scicomp.stackexchange.com_en_all_2026-10.zim",
+        "size": "94 MB",
+        "rename": "computational-sciences.zim"
+    },
+    "science-fiction":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/scifi.stackexchange.com_en_all_2026-10.zim",
+        "size": "1.2 GB",
+        "rename": "science-fiction.zim"
+    },
+    "security":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/security.stackexchange.com_en_all_2026-10.zim",
+        "size": "419 MB",
+        "rename": "security.zim"
+    },
+    "serverfault":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/serverfault.com_en_all_2026-10.zim",
+        "size": "1.5 GB",
+        "rename": "serverfault.zim"
+    },
+    "skeptics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/skeptics.stackexchange.com_en_all_2026-10.zim",
+        "size": "175 MB",
+        "rename": "skeptics.zim"
+    },
+    "software-engineering":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/softwareengineering.stackexchange.com_en_all_2026-10.zim",
+        "size": "458 MB",
+        "rename": "software-engineering.zim"
+    },
+    "software-quality-testing":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/sqa.stackexchange.com_en_all_2026-10.zim",
+        "size": "84 MB",
+        "rename": "software-quality-testing.zim"
+    },
+    "software-recommendations":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/softwarerecs.stackexchange.com_en_all_2026-10.zim",
+        "size": "212 MB",
+        "rename": "software-recommendations.zim"
+    },
+    "sound":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/sound.stackexchange.com_en_all_2026-10.zim",
+        "size": "73 MB",
+        "rename": "sound.zim"
+    },
+    "space":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/space.stackexchange.com_en_all_2026-10.zim",
+        "size": "381 MB",
+        "rename": "space.zim"
+    },
+    "sports":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/sports.stackexchange.com_en_all_2026-10.zim",
+        "size": "42 MB",
+        "rename": "sports.zim"
+    },
+    "statistics":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/stats.stackexchange.com_en_all_2026-10.zim",
+        "size": "1.5 GB",
+        "rename": "statistics.zim"
+    },
+    "sustainability":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/sustainability.stackexchange.com_en_all_2026-10.zim",
+        "size": "26 MB",
+        "rename": "sustainability.zim"
+    },
+    "tor-browser":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/tor.stackexchange.com_en_all_2026-10.zim",
+        "size": "30 MB",
+        "rename": "tor-browser.zim"
+    },
+    "travel":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/travel.stackexchange.com_en_all_2026-10.zim",
+        "size": "441 MB",
+        "rename": "travel.zim"
+    },
+    "user-experience-ux":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/ux.stackexchange.com_en_all_2026-10.zim",
+        "size": "521 MB",
+        "rename": "user-experience-ux.zim"
+    },
+    "vegetarianism":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/vegetarianism.stackexchange.com_en_all_2026-10.zim",
+        "size": "9.3 MB",
+        "rename": ".zim"
+    },
+    "video-production":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/video.stackexchange.com_en_all_2026-10.zim",
+        "size": "73 MB",
+        "rename": "video-production.zim"
+    },
+    "web-apps":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/webapps.stackexchange.com_en_all_2026-10.zim",
+        "size": "276 MB",
+        "rename": "web-apps.zim"
+    },
+    "webmaster":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/webmasters.stackexchange.com_en_all_2026-10.zim",
+        "size": "216 MB",
+        "rename": "webmaster.zim"
+    },
+    "woodworking":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/woodworking.stackexchange.com_en_all_2026-10.zim",
+        "size": "102 MB",
+        "rename": "woodworking.zim"
+    },
+    "workplace":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/workplace.stackexchange.com_en_all_2026-10.zim",
+        "size": "234 MB",
+        "rename": "workplace.zim"
+    },
+    "world-building":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/worldbuilding.stackexchange.com_en_all_2026-10.zim",
+        "size": "802 MB",
+        "rename": "world-building.zim"
+    },
+    "writing":
+    {
+        "url": "https://lb.download.kiwix.org/zim/stack_exchange/writing.stackexchange.com_en_all_2026-10.zim",
+        "size": "98 MB",
+        "rename": "writing.zim"
+    }
+}
