@@ -6,16 +6,15 @@ set -euo pipefail
 # Downloads will be saved inside that same JSON file's directory
 # (./translate for translation models, ./zim_files for ZIM/StackExchange files).
 # ==============================================================================
-TRANSLATE_JSON_DIR="."
+TRANSLATE_JSON_DIR="./translate"
 TRANSLATE_JSON_NAME="download.json"
 
-ZIM_JSON_DIR="."
+ZIM_JSON_DIR="./zim_files"
 ZIM_JSON_NAME="download.json"
 
-STACK_JSON_DIR="."
+STACK_JSON_DIR="./zim_files"
 STACK_JSON_NAME="stack-exchange.json"
 
-# Check required tools
 if ! command -v python3 >/dev/null 2>&1; then
     echo "ERROR: 'python3' is required to parse JSON files."
     exit 1
