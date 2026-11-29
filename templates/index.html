@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Great Box</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h2>The Great Box</h2>
+            <button class="btn-dark" onclick="loadZimFiles()">Refresh</button>
+        </div>
+        <div class="folder-info">ZIM folder: {{ zim_dir }}</div>
+
+        <div class="section-title">Archives</div>
+        <div class="zim-list" id="zimList">
+            <div class="empty-state">Loading archives...</div>
+        </div>
+
+        <div class="search-box">
+            <select id="searchScope" onchange="onSearchScopeChange()">
+                <option value="selected">Search Selected ZIM</option>
+                <option value="all">Search All ZIM Archives</option>
+            </select>
+            <input type="text" id="searchInput" placeholder="Search articles..." onkeyup="handleSearch(event)">
+        </div>
+
+        <div class="search-results" id="searchResults">
+            <div class="empty-state">Enter a search query...</div>
+        </div>
+    </aside>
+
+    <main class="viewer">
+        <div class="toolbar">
+            <span class="current-doc" id="currentDocLabel">No archive selected</span>
+            <span class="selection-hint">Select article text to send it to the translator</span>
+        </div>
+        <iframe id="contentFrame" name="contentFrame" title="ZIM article viewer" onload="attachFrameSelectionListener()"></iframe>
+    </main>
+
+    <aside class="translator-panel">
+        <section class="panel-section">
+            <div class="panel-header">
+                <h3>Translator</h3>
+                <span class="models-badge" id="modelsInfo">Loading...</span>
+                <button onclick="reloadLanguages(true)">Reload</button>
+            </div>
+
+            <div class="lang-controls">
+                <div class="lang-row">
+                    <select id="trSrcLang" title="Source language" style="width: 30%;"></select>
+                    <button onclick="swapLanguages()" title="Swap languages">⇄</button>
+                    <select id="trTgtLang" title="Target language" style="width: 30%;"></select>
+                    <input type="hidden" id="trViaEn" value="true">
+                </div>
+            </div>
+
+            <div class="field-group">
+                <div class="field-label-row">
+                    <label for="trSourceText">Source text</label>
+                    <button onclick="clearTranslator()">Clear</button>
+                </div>
+                <textarea id="trSourceText" placeholder="Select text from an article or type here..."></textarea>
+            </div>
+
+            <div class="panel-actions">
+                <button class="btn-primary" id="btnDoTranslate" onclick="runPairTranslation()">Translate</button>
+            </div>
+
+            <div class="field-group">
+                <div class="field-label-row">
+                    <label for="trResultText">Translation</label>
+                    <button onclick="copyTranslation()">Copy</button>
+                </div>
+                <textarea id="trResultText" readonly placeholder="The translation will appear here..."></textarea>
+            </div>
+
+            <div class="status-bar" id="trStatus">Ready</div>
+        </section>
+
+        <section class="panel-section ai-section">
+            <div class="panel-header">
+                <h3>AI Model</h3>
+                <span class="models-badge" id="ollamaStatus">Checking Ollama...</span>
+            </div>
+
+            <div class="model-row">
+                <select id="ollamaModel" title="Installed Ollama model">
+                    <option value="">Loading local models...</option>
+                </select>
+                <button onclick="loadOllamaModels()">Refresh</button>
+            </div>
+        </section>
+    </aside>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

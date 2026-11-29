@@ -1,0 +1,296 @@
+{
+    "ar":
+    {
+        "langname": "arabic",
+        "to_english_model": "translate-ar_en-1_0.argosmodel",
+        "from_english_model": "translate-en_ar-1_0.argosmodel"
+    },
+    "az":
+    {
+        "langname": "azerbaijani",
+        "to_english_model": "translate-az_en-1_5.argosmodel",
+        "from_english_model": "translate-en_az-1_5.argosmodel"
+    },
+    "bg":
+    {
+        "langname": "bulgarian",
+        "to_english_model": "translate-bg_en-1_9.argosmodel",
+        "from_english_model": "translate-en_bg-1_9.argosmodel"
+    },
+    "bn":
+    {
+        "langname": "bengali",
+        "to_english_model": "translate-bn_en-1_9.argosmodel",
+        "from_english_model": "translate-en_bn-1_9.argosmodel"
+    },
+    "ca":
+    {
+        "langname": "catalan",
+        "to_english_model": "translate-ca_en-1_7.argosmodel",
+        "from_english_model": "translate-en_ca-1_9.argosmodel"
+    },
+    "cs":
+    {
+        "langname": "czech",
+        "to_english_model": "translate-cs_en-1_9_6.argosmodel",
+        "from_english_model": "translate-en_cs-1_9_6.argosmodel"
+    },
+    "da":
+    {
+        "langname": "danish",
+        "to_english_model": "translate-da_en-1_9.argosmodel",
+        "from_english_model": "translate-en_da-1_9.argosmodel"
+    },
+    "de":
+    {
+        "langname": "german",
+        "to_english_model": "translate-de_en-1_3.argosmodel",
+        "from_english_model": "translate-en_de-1_3.argosmodel"
+    },
+    "el":
+    {
+        "langname": "greek",
+        "to_english_model": "translate-el_en-1_9.argosmodel",
+        "from_english_model": "translate-en_el-1_9.argosmodel"
+    },
+    "eo":
+    {
+        "langname": "esperanto",
+        "to_english_model": "translate-eo_en-1_5.argosmodel",
+        "from_english_model": "translate-en_eo-1_5.argosmodel"
+    },
+    "es":
+    {
+        "langname": "spanish",
+        "to_english_model": "translate-es_en-1_9.argosmodel",
+        "from_english_model": "translate-en_es-1_0.argosmodel"
+    },
+    "et":
+    {
+        "langname": "estonian",
+        "to_english_model": "translate-et_en-1_9.argosmodel",
+        "from_english_model": "translate-en_et-1_9.argosmodel"
+    },
+    "eu":
+    {
+        "langname": "basque",
+        "to_english_model": "translate-eu_en-1_9.argosmodel",
+        "from_english_model": "translate-en_eu-1_9.argosmodel"
+    },
+    "fa":
+    {
+        "langname": "persian",
+        "to_english_model": "translate-fa_en-1_5.argosmodel",
+        "from_english_model": "translate-en_fa-1_5.argosmodel"
+    },
+    "fi":
+    {
+        "langname": "finnish",
+        "to_english_model": "translate-fi_en-1_9.argosmodel",
+        "from_english_model": "translate-en_fi-1_9.argosmodel"
+    },
+    "fr":
+    {
+        "langname": "french",
+        "to_english_model": "translate-fr_en-1_9.argosmodel",
+        "from_english_model": "translate-en_fr-1_9.argosmodel"
+    },
+    "ga":
+    {
+        "langname": "irish",
+        "to_english_model": "translate-ga_en-1_1.argosmodel",
+        "from_english_model": "translate-en_ga-1_1.argosmodel"
+    },
+    "gl":
+    {
+        "langname": "galician",
+        "to_english_model": "translate-gl_en-1_9.argosmodel",
+        "from_english_model": "translate-en_gl-1_9.argosmodel"
+    },
+    "he":
+    {
+        "langname": "hebrew",
+        "to_english_model": "translate-he_en-1_5.argosmodel",
+        "from_english_model": "translate-en_he-1_5.argosmodel"
+    },
+    "hi":
+    {
+        "langname": "hindi",
+        "to_english_model": "translate-hi_en-1_1.argosmodel",
+        "from_english_model": "translate-en_hi-1_1.argosmodel"
+    },
+    "hu":
+    {
+        "langname": "hungarian",
+        "to_english_model": "translate-hu_en-1_9.argosmodel",
+        "from_english_model": "translate-en_hu-1_9.argosmodel"
+    },
+    "id":
+    {
+        "langname": "indonesian",
+        "to_english_model": "translate-id_en-1_9.argosmodel",
+        "from_english_model": "translate-en_id-1_9.argosmodel"
+    },
+    "it":
+    {
+        "langname": "italian",
+        "to_english_model": "translate-it_en-1_0.argosmodel",
+        "from_english_model": "translate-en_it-1_0.argosmodel"
+    },
+    "ja":
+    {
+        "langname": "japanese",
+        "to_english_model": "translate-ja_en-1_1.argosmodel",
+        "from_english_model": "translate-en_ja-1_1.argosmodel"
+    },
+    "ko":
+    {
+        "langname": "korean",
+        "to_english_model": "translate-ko_en-1_1.argosmodel",
+        "from_english_model": "translate-en_ko-1_1.argosmodel"
+    },
+    "ky":
+    {
+        "langname": "kyrgyz",
+        "to_english_model": "translate-ky_en-1_4.argosmodel",
+        "from_english_model": "translate-en_ky-1_4.argosmodel"
+    },
+    "lt":
+    {
+        "langname": "lithuanian",
+        "to_english_model": "translate-lt_en-1_9.argosmodel",
+        "from_english_model": "translate-en_lt-1_9.argosmodel"
+    },
+    "lv":
+    {
+        "langname": "latvian",
+        "to_english_model": "translate-lv_en-1_9.argosmodel",
+        "from_english_model": "translate-en_lv-1_9.argosmodel"
+    },
+    "ms":
+    {
+        "langname": "malay",
+        "to_english_model": "translate-ms_en-1_9.argosmodel",
+        "from_english_model": "translate-en_ms-1_9.argosmodel"
+    },
+    "nb":
+    {
+        "langname": "norwegian",
+        "to_english_model": "translate-nb_en-1_9.argosmodel",
+        "from_english_model": "translate-en_nb-1_9.argosmodel"
+    },
+    "nl":
+    {
+        "langname": "dutch",
+        "to_english_model": "translate-nl_en-1_8.argosmodel",
+        "from_english_model": "translate-en_nl-1_8.argosmodel"
+    },
+    "pb":
+    {
+        "langname": "portuguese-brazil",
+        "to_english_model": "translate-pb_en-1_9.argosmodel",
+        "from_english_model": "translate-en_pb-1_9.argosmodel"
+    },
+    "pl":
+    {
+        "langname": "polish",
+        "to_english_model": "translate-pl_en-1_9.argosmodel",
+        "from_english_model": "translate-en_pl-1_9.argosmodel"
+    },
+    "pt":
+    {
+        "langname": "portuguese",
+        "to_english_model": "translate-pt_en-1_9.argosmodel",
+        "from_english_model": "translate-en_pt-1_9.argosmodel"
+    },
+    "ro":
+    {
+        "langname": "romanian",
+        "to_english_model": "translate-ro_en-1_9.argosmodel",
+        "from_english_model": "translate-en_ro-1_9.argosmodel"
+    },
+    "ru":
+    {
+        "langname": "russian",
+        "to_english_model": "translate-ru_en-1_9.argosmodel",
+        "from_english_model": "translate-en_ru-1_9.argosmodel"
+    },
+    "sk":
+    {
+        "langname": "slovakian",
+        "to_english_model": "translate-sk_en-1_9.argosmodel",
+        "from_english_model": "translate-en_sk-1_9.argosmodel"
+    },
+    "sl":
+    {
+        "langname": "slovenian",
+        "to_english_model": "translate-sl_en-1_9.argosmodel",
+        "from_english_model": "translate-en_sl-1_9.argosmodel"
+    },
+    "sq":
+    {
+        "langname": "albanian",
+        "to_english_model": "translate-sq_en-1_9.argosmodel",
+        "from_english_model": "translate-en_sq-1_9.argosmodel"
+    },
+    "sv":
+    {
+        "langname": "swedish",
+        "to_english_model": "translate-sv_en-1_5.argosmodel",
+        "from_english_model": "translate-en_sv-1_5.argosmodel"
+    },
+    "sw":
+    {
+        "langname": "swahili",
+        "to_english_model": "translate-sw_en-1_11.argosmodel",
+        "from_english_model": "translate-en_sw-1_11.argosmodel"
+    },
+    "th":
+    {
+        "langname": "thai",
+        "to_english_model": "translate-th_en-1_9.argosmodel",
+        "from_english_model": "translate-en_th-1_9.argosmodel"
+    },
+    "tl":
+    {
+        "langname": "tagalog",
+        "to_english_model": "translate-tl_en-1_9.argosmodel",
+        "from_english_model": "translate-en_tl-1_9.argosmodel"
+    },
+    "tr":
+    {
+        "langname": "turkish",
+        "to_english_model": "translate-tr_en-1_5.argosmodel",
+        "from_english_model": "translate-en_tr-1_5.argosmodel"
+    },
+    "uk":
+    {
+        "langname": "ukrainian",
+        "to_english_model": "translate-uk_en-1_9.argosmodel",
+        "from_english_model": "translate-en_uk-1_4.argosmodel"
+    },
+    "ur":
+    {
+        "langname": "urdu",
+        "to_english_model": "translate-ur_en-1_9.argosmodel",
+        "from_english_model": "translate-en_ur-1_9.argosmodel"
+    },
+    "vi":
+    {
+        "langname": "vietnamese",
+        "to_english_model": "translate-vi_en-1_9.argosmodel",
+        "from_english_model": "translate-en_vi-1_9.argosmodel"
+    },
+    "zh":
+    {
+        "langname": "chinese",
+        "to_english_model": "translate-zh_en-1_9.argosmodel",
+        "from_english_model": "translate-en_zh-1_9.argosmodel"
+    },
+    "zt":
+    {
+        "langname": "chinese-traditional",
+        "to_english_model": "translate-zt_en-1_9.argosmodel",
+        "from_english_model": "translate-en_zt-1_9.argosmodel"
+    }
+}
