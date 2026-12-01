@@ -188,3 +188,4 @@ translate/*
 zim_files/*
 !zim_files/download.json
 !zim_files/stack-exchange.json
+.DS_Store
