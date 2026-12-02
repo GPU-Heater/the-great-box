@@ -63,6 +63,8 @@ def serve_zim_content(filename: str, entry_path: str | None):
     item = entry.get_item()
     content = bytes(item.content)
     mimetype = item.mimetype or "application/octet-stream"
-    content = prepare_archive_html(content, filename, mimetype)
+    content = prepare_archive_html(
+        content, filename, mimetype, decoded_path if entry_path else None
+    )
 
     return Response(content, mimetype=mimetype)

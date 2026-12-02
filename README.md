@@ -14,7 +14,7 @@ Large ZIM archives and Argos Translate model packages are intentionally not incl
 - List available `.zim` archives and open an archive's main page.
 - Search the selected archive or search all available archives.
 - Open articles from search results.
-- Disable article hyperlinks in the viewer. Archive content is navigated through the archive list and search results only.
+- Navigate between articles using internal ZIM links and the viewer Home, Back, and Forward controls.
 - Select article text and send it to Argos Translate.
 - Choose source and target languages from the included language index.
 - Discover models installed on the configured Ollama server and select one from the UI.
@@ -159,7 +159,7 @@ Set `ZIM_DIR` to use a different archive directory.
 
 ### Archive navigation
 
-Select an archive from the sidebar to open its main page. To open other articles, search the selected archive or choose the all-archives search scope and open a result. Article hyperlinks embedded in ZIM pages are disabled. Static resources such as stylesheets and images continue to load.
+Select an archive from the sidebar to open its main page. To open other articles, search the selected archive or choose the all-archives search scope and open a result. Internal article hyperlinks navigate within the selected ZIM archive. The viewer toolbar provides Home, Back, and Forward navigation.
 
 ## Argos Translate setup
 
@@ -216,7 +216,7 @@ Relevant environment variables:
 | `GET` | `/` | Main application page |
 | `GET` | `/api/files` | List ZIM archives |
 | `GET` | `/api/search?q=...&scope=selected&filename=...` | Search one archive or all archives |
-| `GET` | `/zim/<filename>/...` | Read an archive entry with article navigation links disabled |
+| `GET` | `/zim/<filename>/...` | Read an archive entry with internal links routed within the archive |
 | `GET` | `/api/languages` | List configured translation languages |
 | `POST` | `/api/translate` | Translate text |
 | `GET` | `/api/ollama/models` | List installed Ollama models and current selection |

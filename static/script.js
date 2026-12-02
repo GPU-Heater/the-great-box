@@ -2,6 +2,9 @@ let selectedZim = null;
 let currentArticlePath = null;
 let searchTimeout = null;
 let languagesMap = {};
+let articleHistory = [];
+let articleHistoryIndex = -1;
+let pendingHistoryAction = "push";
 
 async function loadZimFiles() {
     const listElement = document.getElementById("zimList");
@@ -69,10 +72,14 @@ function createEmptyState(message) {
 function selectZim(filename, title) {
     selectedZim = filename;
     currentArticlePath = null;
+    articleHistory = [];
+    articleHistoryIndex = -1;
+    pendingHistoryAction = "reset";
 
     document.getElementById("currentDocLabel").textContent = title || filename;
 
     loadZimFiles();
+    updateNavigationButtons();
     loadCurrentFrame();
 }
 
@@ -100,8 +107,92 @@ function openArticle(path, sourceFilename = null) {
 
     if (!selectedZim) return;
     currentArticlePath = path;
+    pendingHistoryAction = "push";
     document.getElementById("currentDocLabel").textContent = path;
     loadCurrentFrame();
+}
+
+function updateNavigationButtons() {
+    const hasArchive = Boolean(selectedZim);
+    document.getElementById("homeButton").disabled = !hasArchive;
+    document.getElementById("backButton").disabled = articleHistoryIndex <= 0;
+    document.getElementById("forwardButton").disabled =
+        articleHistoryIndex < 0 || articleHistoryIndex >= articleHistory.length - 1;
+}
+
+function readFrameNavigationEntry() {
+    const frame = document.getElementById("contentFrame");
+    const frameUrl = new URL(frame.contentWindow.location.href);
+    const match = frameUrl.pathname.match(/^\/zim\/([^/]+)\/?(.*)$/);
+    if (!match) return null;
+
+    const filename = decodeURIComponent(match[1]);
+    const path = match[2]
+        .split("/")
+        .filter(Boolean)
+        .map(segment => decodeURIComponent(segment))
+        .join("/");
+
+    return {
+        filename,
+        path,
+        url: `${frameUrl.pathname}${frameUrl.search}${frameUrl.hash}`
+    };
+}
+
+function recordFrameNavigation(entry) {
+    const archiveChanged = selectedZim !== entry.filename;
+    selectedZim = entry.filename;
+    currentArticlePath = entry.path || null;
+
+    if (archiveChanged) loadZimFiles();
+
+    if (pendingHistoryAction === "reset") {
+        articleHistory = [entry];
+        articleHistoryIndex = 0;
+    } else if (pendingHistoryAction !== "traverse") {
+        const currentEntry = articleHistory[articleHistoryIndex];
+        if (!currentEntry || currentEntry.filename !== entry.filename || currentEntry.url !== entry.url) {
+            articleHistory = articleHistory.slice(0, articleHistoryIndex + 1);
+            articleHistory.push(entry);
+            articleHistoryIndex = articleHistory.length - 1;
+        }
+    }
+
+    pendingHistoryAction = "push";
+    updateNavigationButtons();
+}
+
+function navigateHistory(offset) {
+    const targetIndex = articleHistoryIndex + offset;
+    if (targetIndex < 0 || targetIndex >= articleHistory.length) return;
+
+    articleHistoryIndex = targetIndex;
+    const entry = articleHistory[targetIndex];
+    const archiveChanged = selectedZim !== entry.filename;
+    selectedZim = entry.filename;
+    currentArticlePath = entry.path || null;
+    pendingHistoryAction = "traverse";
+
+    if (archiveChanged) loadZimFiles();
+    document.getElementById("currentDocLabel").textContent = entry.path || selectedZim;
+    updateNavigationButtons();
+    document.getElementById("contentFrame").src = entry.url;
+}
+
+function goHome() {
+    if (!selectedZim) return;
+    currentArticlePath = null;
+    pendingHistoryAction = "push";
+    loadCurrentFrame();
+}
+
+function goBack() {
+    navigateHistory(-1);
+}
+
+function goForward() {
+    navigateHistory(1);
 }
 
 function attachFrameSelectionListener() {
@@ -111,23 +202,40 @@ function attachFrameSelectionListener() {
         const frameDocument = frame.contentDocument || frame.contentWindow.document;
         if (!frameDocument) return;
 
-        frameDocument.addEventListener("mouseup", () => {
-            const selectedText = (frame.contentWindow.getSelection() || "").toString().trim();
-            if (selectedText) {
-                document.getElementById("trSourceText").value = selectedText;
-                document.getElementById("trStatus").textContent = "Selected article text was copied to the translator.";
-            }
-        });
-
-        const frameUrl = new URL(frame.contentWindow.location.href);
-        const archivePrefix = selectedZim ? `/zim/${encodeURIComponent(selectedZim)}/` : "";
-        if (archivePrefix && frameUrl.pathname.startsWith(archivePrefix)) {
-            currentArticlePath = decodeURIComponent(frameUrl.pathname.slice(archivePrefix.length));
+        if (!frameDocument.greatBoxSelectionListenerAttached) {
+            frameDocument.addEventListener("mouseup", () => {
+                const selectedText = (frame.contentWindow.getSelection() || "").toString().trim();
+                if (selectedText) {
+                    document.getElementById("trSourceText").value = selectedText;
+                    document.getElementById("trStatus").textContent = "Selected article text was copied to the translator.";
+                }
+            });
+            frameDocument.greatBoxSelectionListenerAttached = true;
         }
 
-        const documentTitle = frameDocument.title || currentArticlePath || selectedZim;
-        if (documentTitle) {
-            document.getElementById("currentDocLabel").textContent = documentTitle;
+        if (!frameDocument.greatBoxHashListenerAttached) {
+            frameDocument.defaultView.addEventListener("hashchange", () => {
+                try {
+                    const entry = readFrameNavigationEntry();
+                    if (entry) {
+                        recordFrameNavigation(entry);
+                        const documentTitle = frameDocument.title || entry.path || entry.filename;
+                        document.getElementById("currentDocLabel").textContent = documentTitle;
+                    }
+                } catch (error) {
+                    console.warn("Could not update article navigation history:", error);
+                }
+            });
+            frameDocument.greatBoxHashListenerAttached = true;
+        }
+
+        const entry = readFrameNavigationEntry();
+        if (entry) {
+            recordFrameNavigation(entry);
+            const documentTitle = frameDocument.title || entry.path || entry.filename;
+            if (documentTitle) {
+                document.getElementById("currentDocLabel").textContent = documentTitle;
+            }
         }
     } catch (error) {
         console.warn("Could not inspect the current article frame:", error);
@@ -378,6 +486,7 @@ async function selectOllamaModel() {
 
 document.getElementById("ollamaModel").addEventListener("change", selectOllamaModel);
 
+updateNavigationButtons();
 loadZimFiles();
 reloadLanguages(false);
 loadOllamaModels();

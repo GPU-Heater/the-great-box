@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import os
+import posixpath
 import re
 import threading
 from pathlib import Path
@@ -135,21 +136,63 @@ def search_single_archive(filename: str, query_text: str, limit: int = 25) -> li
     return results
 
 
-def prepare_archive_html(content: bytes, filename: str, mimetype: str) -> bytes:
+def _archive_entry_url(filename: str, entry_path: str) -> str:
+    archive_url = f"/zim/{quote(filename, safe='')}/"
+    path_parts = [quote(part, safe="") for part in entry_path.split("/") if part]
+    return archive_url + "/".join(path_parts)
+
+
+def _rewrite_internal_link(href: str, filename: str, current_path: str) -> str | None:
+    parsed = urlsplit(href)
+    if parsed.scheme or parsed.netloc:
+        return None
+
+    link_path = unquote(parsed.path)
+    if not link_path:
+        target_path = current_path
+    elif link_path.startswith("/"):
+        target_path = link_path.lstrip("/")
+    else:
+        target_path = posixpath.join(posixpath.dirname(current_path), link_path)
+
+    target_path = posixpath.normpath("/" + target_path).lstrip("/")
+    if target_path == ".":
+        target_path = ""
+
+    target = _archive_entry_url(filename, target_path)
+    return urlunsplit(("", "", target, parsed.query, parsed.fragment))
+
+
+def prepare_archive_html(
+    content: bytes,
+    filename: str,
+    mimetype: str,
+    entry_path: str | None = None,
+) -> bytes:
     if "html" not in (mimetype or "").lower():
         return content
 
     soup = BeautifulSoup(content, "html.parser")
     encoded_filename = quote(filename, safe="")
+    current_path = entry_path or ""
 
     for tag in soup.find_all(True):
         if tag.name in {"a", "area"}:
-            tag.attrs.pop("href", None)
-            tag.attrs.pop("target", None)
+            href = tag.get("href")
+            if isinstance(href, str):
+                rewritten_href = _rewrite_internal_link(href, filename, current_path)
+                if rewritten_href is None:
+                    tag.attrs.pop("href", None)
+                    tag["aria-disabled"] = "true"
+                    tag["tabindex"] = "-1"
+                else:
+                    tag["href"] = rewritten_href
+                    tag.attrs.pop("aria-disabled", None)
+                    tag.attrs.pop("tabindex", None)
+                    tag.attrs.pop("target", None)
+
             tag.attrs.pop("onclick", None)
             tag.attrs.pop("onauxclick", None)
-            tag["aria-disabled"] = "true"
-            tag["tabindex"] = "-1"
 
         for attribute in ("href", "src", "action", "poster", "data"):
             if attribute == "href" and tag.name in {"a", "area"}:

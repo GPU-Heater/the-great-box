@@ -34,6 +34,11 @@
 
     <main class="viewer">
         <div class="toolbar">
+            <div class="navigation-controls">
+                <button type="button" id="homeButton" onclick="goHome()" disabled>Home</button>
+                <button type="button" id="backButton" onclick="goBack()" disabled>Back</button>
+                <button type="button" id="forwardButton" onclick="goForward()" disabled>Forward</button>
+            </div>
             <span class="current-doc" id="currentDocLabel">No archive selected</span>
             <span class="selection-hint">Select article text to send it to the translator</span>
         </div>
