@@ -348,7 +348,7 @@ async function reloadLanguages(forceReload = false) {
         }
 
         sourceSelect.value = previousSource || "en";
-        targetSelect.value = previousTarget || (languagesMap.tr ? "tr" : "en");
+        targetSelect.value = previousTarget || (languagesMap.tr ? "de" : "en");
     } catch (error) {
         document.getElementById("modelsInfo").textContent = "Language index unavailable";
         document.getElementById("trStatus").textContent = `Could not load languages: ${error.message}`;
